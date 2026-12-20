@@ -20,6 +20,8 @@
 | **⚡ CreativeStudioWeb & Lara Bot** | Automated Digital Commerce, Mini App & Reseller Bot | Collision-free `+$0.01` & Remark KHQR allocation, signed HMAC webhooks, automated upstream sourcing, Pyrogram `Lara` ops bot | [Showcase](https://github.com/Terminators-S/creativestudioweb-bot) · [Live Demo](https://terminators-s.github.io/creativestudioweb-bot/) |
 | **💳 KHQR Self-Develop** | Standalone Reusable KHQR/ABA Payment Verification Core | Minor-unit cent fingerprint + `REMARK_PRIMARY` allocation, 8m TTL + 5m grace, immutable `Trx ID` deduplication, signed webhooks | [Repository](https://github.com/Terminators-S/khqr-Tele-webhook) |
 | **🏍️ BikeBoss** | IoT Motorcycle Security, Crash Detection & Keyless Telegram Mini App | Seeed ESP32-S3 + 100Hz IMU 3-stage crash physics, EMA BLE unlock, Haversine geofence, 4G/Wi-Fi/SPIFFS failover, signed OTA & KHQR billing | [Showcase](https://github.com/Terminators-S/bikeboss-showcase) · [Live Demo](https://terminators-s.github.io/bikeboss-showcase/) |
+| **💊 PillCountingmachine** | Edge Computer-Vision Pill Counter & FEFO Pharmacy Platform | Raspberry Pi USB vision + 3-model ML ensemble, Next.js + NestJS/Prisma SSE fleet console, counting tolerance & FEFO lot control | [Repository](https://github.com/Terminators-S/PillCountingmachine) · [Live Demo](https://terminators-s.github.io/PillCountingmachine/) |
+| **📊 SI Markets (XAUUSD AI)** | Evidence-First AI Market Signal & Research System | Source quality gate, eligible Strategy Book contracts, competing failure hypotheses, independent deterministic risk veto (`NONE` execution) | [Showcase](https://github.com/Terminators-S/si-markets-showcase) · [Live Demo](https://terminators-s.github.io/si-markets-showcase/) |
 
 ---
 
