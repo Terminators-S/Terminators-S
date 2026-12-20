@@ -19,6 +19,7 @@
 | **🛡️ SIScan Bot (`@nspguardbot`)** | Hybrid Cloud + Local-First Security & Bilingual AI Guard | Up to 2 GB MTProto streaming, Bubblewrap `uid=65534` sandbox, ClamAV + YARA-Forge, EN/KM scam guard, `/agent` approval, ephemeral `/admin` tunnel | [Showcase](https://github.com/Terminators-S/siscan-bot) · [Live Demo](https://terminators-s.github.io/siscan-bot/) · [Core Engine](https://github.com/Terminators-S/nsp-guard) |
 | **⚡ CreativeStudioWeb & Lara Bot** | Automated Digital Commerce, Mini App & Reseller Bot | Collision-free `+$0.01` & Remark KHQR allocation, signed HMAC webhooks, automated upstream sourcing, Pyrogram `Lara` ops bot | [Showcase](https://github.com/Terminators-S/creativestudioweb-bot) · [Live Demo](https://terminators-s.github.io/creativestudioweb-bot/) |
 | **💳 KHQR Self-Develop** | Standalone Reusable KHQR/ABA Payment Verification Core | Minor-unit cent fingerprint + `REMARK_PRIMARY` allocation, 8m TTL + 5m grace, immutable `Trx ID` deduplication, signed webhooks | [Repository](https://github.com/Terminators-S/khqr-Tele-webhook) |
+| **🏍️ BikeBoss** | IoT Motorcycle Security, Crash Detection & Keyless Telegram Mini App | Seeed ESP32-S3 + 100Hz IMU 3-stage crash physics, EMA BLE unlock, Haversine geofence, 4G/Wi-Fi/SPIFFS failover, signed OTA & KHQR billing | [Showcase](https://github.com/Terminators-S/bikeboss-showcase) · [Live Demo](https://terminators-s.github.io/bikeboss-showcase/) |
 
 ---
 
